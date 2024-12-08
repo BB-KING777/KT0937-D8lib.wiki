@@ -55,7 +55,7 @@ kt0937_setVolume(20);       // 0-31 range
 
 # Documentation Sections
 
-- [Installation](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/installation)
+- [Installation](https://github.com/BB-KING777/KT0937-D8lib/wiki/Installation)
 - [Basic Usage](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/basic-usage)
 - [API Reference](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/api-reference)
 - [Configuration](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/configuration)

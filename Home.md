@@ -56,11 +56,11 @@ kt0937_setVolume(20);       // 0-31 range
 # Documentation Sections
 
 - [Installation](https://github.com/BB-KING777/KT0937-D8lib/wiki/Installation)
-- [Basic Usage](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/basic-usage)
-- [API Reference](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/api-reference)
-- [Configuration](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/configuration)
-- [Advanced Features](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/advanced-features)
-- [Troubleshooting](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/troubleshooting)
+- [Basic Usage](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/basic-usage) (coming soon)
+- [API Reference](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/api-reference) (coming soon)
+- [Configuration](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/configuration) (coming soon)
+- [Advanced Features](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/advanced-features) (coming soon)
+- [Troubleshooting](https://github.com/BB-KING777/KT0937-D8lib/wiki/Home/troubleshooting) (coming soon)
 
 # Support
 If you encounter any issues or have questions, please:
